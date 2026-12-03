@@ -505,6 +505,21 @@ body {
   margin: 0 auto;
   padding: 0 clamp(24px, 4.5vw, 56px);
 }
+@media (min-width: 1800px) {
+  .wrap {
+    max-width: 1640px;
+  }
+}
+@media (min-width: 2200px) {
+  .wrap {
+    max-width: 1960px;
+  }
+}
+@media (min-width: 2800px) {
+  .wrap {
+    max-width: 2300px;
+  }
+}
 @media (max-width: 640px) {
   .wrap {
     padding: 0 18px;
