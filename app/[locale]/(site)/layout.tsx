@@ -78,7 +78,7 @@ export default async function LocaleLayout({
     name: "TOGO GROUP ADVERTISING",
     url: `${siteUrl}/${locale}`,
     telephone: "+998773004500",
-    email: "info@togogrouppro.uz",
+    email: "togogrouppro@gmail.com",
     address: {
       "@type": "PostalAddress",
       streetAddress: "Yashnobod MFY, 4-Aviasozlar mavzesi, 9-uy",

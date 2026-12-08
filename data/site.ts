@@ -11,7 +11,7 @@ export const contact = {
   phoneHref: "tel:+998773004500",
   telegram: "https://t.me/togo_group_pro",
   instagram: "https://www.instagram.com/togo_group_pro/",
-  email: "info@togogrouppro.uz",
+  email: "togogrouppro@gmail.com",
   address: t(
     "Yashnobod MFY, 4-Aviasozlar mavzesi, 9-uy, Toshkent",
     "г. Ташкент, махалля Яшнабад, 4-й массив Авиасозлар, дом 9",

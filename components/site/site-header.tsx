@@ -37,7 +37,7 @@ export default function SiteHeader({ locale }: { locale: Locale }) {
         <div className="langs desktop-only">{locales.map((item) => <Link key={item} className={item === locale ? "lang on" : "lang"} href={hrefForLocale(item)}>{item.toUpperCase()}</Link>)}</div>
         <button className="icobtn desktop-only" type="button" onClick={toggleTheme} aria-label="Tema almashtirish">{theme === "dark" ? <Sun /> : <Moon />}</button>
         <Link className="cta desktop-only" href={`/${locale}/aloqa`}>{labels.request[locale]}</Link>
-        <a className="callbtn desktop-only" href="tel:+998990000602"><Phone aria-hidden="true" /><b>+998 99 000 06 02</b></a>
+        <a className="callbtn desktop-only" href="tel:+998773004500"><Phone aria-hidden="true" /><b>+998 77 300 45 00</b></a>
         <button className="icobtn burger" type="button" aria-expanded={open} aria-controls="mobile-navigation" onClick={() => setOpen((value) => !value)}>{open ? <X /> : <Menu />}</button>
       </div>
     </div>

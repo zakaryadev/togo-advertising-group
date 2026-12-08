@@ -621,7 +621,7 @@ export function StaticPage({
           <div className="rq">
             {[
               [reqData.labels.manzil, reqData.address],
-              [reqData.labels.telefon, "+998 99 000 06 02"],
+              [reqData.labels.telefon, "+998 77 300 45 00"],
               [reqData.labels.stir, "312481772"],
               [reqData.labels.ifut, "73110"],
               [reqData.labels.hisob, "2020 8000 8073 2289 6001"],
