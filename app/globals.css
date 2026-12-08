@@ -4406,19 +4406,63 @@ html[data-theme="light"] .reference-footer .flogo img {
     grid-template-columns: 1.05fr 1.35fr 0.8fr;
   }
 }
-/* Katta ekranlarda footer yoyilib ketmasin: ustunlar ixcham, chapdan boshlanadi. */
-@media (min-width: 1400px) {
-  .reference-footer .fcols {
-    grid-template-columns: repeat(3, max-content);
+/* Footer joylashuvi (maket): nav 4 ustun x 2 qator, kontaktlar 2 ustunli, ijtimoiy tarmoqlar kvadrat tugmalar. */
+.reference-footer .fsoc a {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  padding: 0;
+  border-radius: 16px;
+}
+.reference-footer .fsoc a svg {
+  width: 22px;
+  height: 22px;
+}
+@media (min-width: 760px) {
+  .reference-footer .fcont {
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+    column-gap: 48px;
+    row-gap: 14px;
     justify-content: start;
-    column-gap: clamp(72px, 7vw, 150px);
   }
-  .reference-footer .fgrid {
-    justify-content: flex-start;
-    gap: 40px 56px;
+  .reference-footer .fcont span {
+    grid-column: 1 / -1;
+  }
+  .reference-footer .flogo {
+    padding-right: 28px;
+    border-right: 1px solid var(--line);
   }
   .reference-footer .footer-values {
-    flex: 0 1 640px;
+    flex: 1 1 380px;
+  }
+  .reference-footer .footer-values p {
+    max-width: 96ch;
+  }
+}
+@media (min-width: 1100px) {
+  .reference-footer .fcols {
+    grid-template-columns: 1.1fr 1.3fr 0.75fr;
+    column-gap: 56px;
+  }
+  .reference-footer .flinks {
+    display: grid;
+    grid-template-columns: repeat(4, max-content);
+    column-gap: 48px;
+    row-gap: 14px;
+  }
+  .reference-footer .flogo img {
+    height: 52px;
+  }
+  .reference-footer .fsoc a {
+    width: 70px;
+    height: 70px;
+    border-radius: 18px;
+  }
+  .reference-footer .fsoc a svg {
+    width: 26px;
+    height: 26px;
   }
 }
 
